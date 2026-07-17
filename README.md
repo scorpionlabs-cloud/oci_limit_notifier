@@ -1,4 +1,4 @@
-# OCI Limit Checker
+# OCI Limit Notifier
 
 Small Go CLI that proactively checks selected OCI service limits, sends an OCI Email Delivery notification when thresholds are exceeded, writes an audit log, and refreshes a clean local dashboard.
 
@@ -15,7 +15,7 @@ Users install from the package:
 tar -xzf oci-limit-checker-linux-amd64.tar.gz
 cd oci-limit-checker-linux-amd64
 vi config.yaml
-sudo ./scripts/install-ubuntu.sh
+sudo bash scripts/install-ubuntu.sh
 ```
 
 The installer deploys to:
